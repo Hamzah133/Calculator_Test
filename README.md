@@ -58,7 +58,7 @@ By completing this assignment, you will learn to:
 
 ## ⚡ Tips  
 - Use `float()` for numbers if you want to allow decimals.  
-- Use `while True` for continuous mode and `break` to exit.   
+- Use a loop for continuous mode and `break` to exit.   
 - Keep your code clean: write one function for each operation.  
 
 ---
